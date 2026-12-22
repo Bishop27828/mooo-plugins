@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "e41974d7-2462-4ddd-a53e-de22c42b17a9",
+    "name": "Jellyfin Discovery",
+    "overview": "Discover a random item from each supported media library.",
+    "description": "Adds a Discover Something New row through Home Screen Sections, with random films, complete TV series, and music artists from the signed-in user's accessible libraries. Requires Home Screen Sections, File Transformation and Plugin Pages.",
+    "owner": "Bishop27828",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "Initial test release for Jellyfin 12.4. Random movies, complete series, music artists and other supported library items. Requires Home Screen Sections.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Bishop27828/mooo-plugins/main/packages/Jellyfin.Discovery-1.0.0.0-12.4.zip",
+        "checksum": "4412FB66AFA20EECBA5A9680D34EAA12",
+        "timestamp": "2026-12-22T11:54:00Z"
+      }
+    ]
+  }
+]

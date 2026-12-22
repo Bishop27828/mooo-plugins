@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.1.0",
+        "changelog": "Adds actual Jellyfin library names above each random item in the Discovery homepage row. Keeps the original media titles, cards and links. Requires the existing Home Screen Sections and File Transformation plugins.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Bishop27828/mooo-plugins/main/packages/Jellyfin.Discovery-1.0.1.0-12.4.zip",
+        "checksum": "E79A4913DEFB9AA5A0EC0201B2C34AD1",
+        "timestamp": "2026-12-22T13:00:00Z"
+      },
+      {
         "version": "1.0.0.0",
         "changelog": "Initial test release for Jellyfin 12.4. Random movies, complete series, music artists and other supported library items. Requires Home Screen Sections.",
         "targetAbi": "12.4.0.0",

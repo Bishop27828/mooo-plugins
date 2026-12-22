@@ -101,7 +101,13 @@ public sealed class DiscoveryResults(
                 }
 
                 if (selected is not null)
-                    results.Add(dtoService.GetBaseItemDto(selected, dtoOptions, user));
+                {
+                    var dto = dtoService.GetBaseItemDto(selected, dtoOptions, user);
+                    // A response-only label for this particular recommendation. No media
+                    // metadata is written, and native title and navigation stay unchanged.
+                    dto.Taglines = [.. (dto.Taglines ?? []), LibraryLabelPrefix + (library.Name ?? collection)];
+                    results.Add(dto);
+                }
             }
             catch (Exception ex)
             {
@@ -111,6 +117,8 @@ public sealed class DiscoveryResults(
         }
         return new QueryResult<BaseItemDto>(results.ToArray());
     }
+
+    internal const string LibraryLabelPrefix = "MoooDiscoveryLibrary:";
 
     internal static BaseItemKind[] GetKinds(string collection) => collection.ToLowerInvariant() switch
     {

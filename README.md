@@ -47,3 +47,16 @@ GPL-3.0-only. See LICENSE.
 - [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-plugin-home-sections)
 - [File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation)
 - [Plugin Pages](https://github.com/IAmParadox27/jellyfin-plugin-pages)
+
+## Version 1.0.1.0 — library labels
+
+The Discovery homepage row now includes the exact library name above each thumbnail. It preserves normal item titles and links and works with custom library names. The original recommendation logic and stable plugin/section IDs are unchanged.
+
+Install the update from the existing Mooo Plugins catalogue and fully stop/start Jellyfin, then hard-refresh the web client. The additional scheduled task **Register Discovery Library Labels** registers a small client asset using File Transformation; if the labels do not appear, run this task and reload with browser cache disabled. The labels target the Jellyfin web homepage only, not the HSS admin preview or native TV apps.
+
+The new release compiles successfully against Jellyfin 12.4.0. Existing registration/type-mapping smoke tests, index transformation tests and a simulated DOM label-rendering test passed. Live rendering on an actual Jellyfin server is not yet verified.
+
+For local DOM tests, install jsdom 26.1.0 in an isolated Node environment and run:
+```sh
+node tests/LabelSmoke/label-smoke.cjs
+```
